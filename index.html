@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Squeaky Truth: An Infographic on the Nike Reax 8 TR</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#D8DDEF] text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#0A2463] uppercase tracking-wider">The Squeaky Truth</h1>
+            <p class="text-lg md:text-2xl font-bold text-gray-700 mt-2">An Investigation into Nike's "Known Defect" and Why Your Warranty Might Be Worthless</p>
+        </header>
+
+        <main class="space-y-16">
+
+            <section class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#3E92CC] mb-6">A Systemic Failure: The Defect Uncovered</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-xl font-bold text-[#0A2463] mb-2">Rapid Onset of the Squeak</h3>
+                        <p class="mb-4">Consumer complaints show the disruptive squeaking of the Nike Reax 8 TR isn't from wear and tear. It's a flaw that appears almost immediately, indicating a fundamental problem with the shoe's design.</p>
+                        <div class="chart-container h-64 md:h-80">
+                            <canvas id="onsetChart"></canvas>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-[#0A2463] mb-2">The Root of the Noise: A Design Flaw</h3>
+                        <p class="mb-4">The problem lies in the "Reax" cushioning system itself. Friction between the hard plastic columns and the softer sole material creates the signature squeak. It's not a manufacturing error; it's how the shoe was designed.</p>
+                        <div class="border-4 border-[#3E92CC] rounded-lg p-4 bg-gray-50">
+                            <div class="text-center font-bold text-[#0A2463]">Shoe Cross-Section</div>
+                            <div class="bg-gray-200 p-2 rounded mt-2 text-center">Insole</div>
+                            <div class="bg-gray-300 p-2 rounded mt-1 text-center">Midsole</div>
+                            <div class="bg-[#3E92CC] p-2 rounded mt-1 text-center text-white font-bold relative">
+                                Reax Cushioning System
+                                <div class="absolute top-full left-1/2 -translate-x-1/2 mt-2 text-sm text-gray-700 w-48">
+                                    <span class="text-2xl text-[#E14D42] absolute -left-4 -top-2">→</span> Friction Point
+                                </div>
+                            </div>
+                            <div class="flex justify-around mt-1">
+                                <div class="w-8 h-12 bg-[#E14D42] rounded-b-md"></div>
+                                <div class="w-8 h-12 bg-[#E14D42] rounded-b-md"></div>
+                                <div class="w-8 h-12 bg-[#E14D42] rounded-b-md"></div>
+                            </div>
+                            <div class="bg-gray-700 p-2 rounded-b-lg mt-0 text-white text-center">Outsole</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#E14D42] mb-6">Corporate Contradiction</h2>
+                <p class="text-center max-w-3xl mx-auto mb-8">Nike's response is a masterclass in double-talk. They admit the problem is a "known defect" but simultaneously claim it's "normal performance," a convenient contradiction to deny warranty claims and avoid accountability.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-center p-6 bg-red-50 border-l-8 border-[#E14D42] rounded-lg">
+                        <p class="text-2xl font-bold text-[#0A2463]">"It's a <span class="underline">known defect</span>."</p>
+                        <p class="text-sm text-gray-600">- Nike Customer Service</p>
+                    </div>
+                    <div class="text-center p-6 bg-blue-50 border-l-8 border-[#3E92CC] rounded-lg">
+                        <p class="text-2xl font-bold text-[#0A2463]">"It's <span class="underline">normal performance</span>."</p>
+                        <p class="text-sm text-gray-600">- Nike Warranty Department</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#3E92CC] mb-6">Your Rights vs. Their Policy</h2>
+                <p class="text-center max-w-3xl mx-auto mb-8">While Nike's warranty process is a frustrating loop designed to protect the company, you have legal rights. The "Implied Warranty of Merchantability" guarantees a product is fit for its ordinary purpose—and a disruptively squeaky shoe is not.</p>
+                <div class="flex flex-col md:flex-row justify-center items-start md:items-center space-y-8 md:space-y-0 md:space-x-8">
+                    <div class="w-full p-4 border-2 border-dashed border-gray-400 rounded-lg">
+                        <h3 class="font-bold text-lg text-center text-[#0A2463] mb-4">Nike's Warranty Loop</h3>
+                        <div class="space-y-4">
+                            <div class="bg-gray-200 p-3 rounded-lg text-center">1. You file a claim</div>
+                            <div class="text-center text-2xl">↓</div>
+                            <div class="bg-gray-200 p-3 rounded-lg text-center">2. Ship shoes to Nike (at your cost)</div>
+                            <div class="text-center text-2xl">↓</div>
+                            <div class="bg-red-100 text-red-800 p-3 rounded-lg text-center font-bold">3. Claim Denied: "Normal Wear"</div>
+                            <div class="text-center text-2xl">↓</div>
+                            <div class="bg-gray-200 p-3 rounded-lg text-center">4. Shoes are not returned</div>
+                        </div>
+                    </div>
+                    <div class="w-full p-4 border-2 border-solid border-[#3E92CC] rounded-lg bg-blue-50">
+                        <h3 class="font-bold text-lg text-center text-[#0A2463] mb-4">Your Consumer Rights</h3>
+                         <div class="space-y-4">
+                            <div class="bg-[#D8DDEF] p-3 rounded-lg text-center">1. Product has an "Implied Warranty"</div>
+                            <div class="text-center text-2xl">↓</div>
+                            <div class="bg-[#D8DDEF] p-3 rounded-lg text-center">2. Must be "fit for ordinary purpose"</div>
+                            <div class="text-center text-2xl">↓</div>
+                            <div class="bg-[#D8DDEF] p-3 rounded-lg text-center font-bold">3. A disruptive squeak fails this test</div>
+                            <div class="text-center text-2xl">↓</div>
+                            <div class="bg-[#D8DDEF] p-3 rounded-lg text-center">4. You are entitled to a remedy</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#3E92CC] mb-6">The Professional's Dilemma</h2>
+                <p class="text-center max-w-3xl mx-auto mb-8">The squeak isn't just an annoyance; it's a professional liability. For those who work in quiet environments, the Reax 8 TR is an unsuitable and costly mistake.</p>
+                <div class="flex justify-around text-center">
+                    <div class="w-1/3">
+                        <div class="text-6xl">⚕️</div>
+                        <h3 class="font-bold text-[#0A2463] mt-2">Healthcare Workers</h3>
+                        <p class="text-sm">Disturbing patients in quiet hospital corridors.</p>
+                    </div>
+                    <div class="w-1/3">
+                        <div class="text-6xl">🧑‍🏫</div>
+                        <h3 class="font-bold text-[#0A2463] mt-2">Educators & Students</h3>
+                        <p class="text-sm">Disrupting classrooms and libraries.</p>
+                    </div>
+                    <div class="w-1/3">
+                        <div class="text-6xl">🏢</div>
+                        <h3 class="font-bold text-[#0A2463] mt-2">Office Professionals</h3>
+                        <p class="text-sm">Creating distractions in focused work environments.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#3E92CC] mb-6">Smarter, Quieter Alternatives</h2>
+                <p class="text-center max-w-3xl mx-auto mb-8">Don't risk the squeak. Professionals in demanding, quiet environments trust these brands to deliver all-day comfort without the noise. Here's how they stack up against the flawed Nike Reax.</p>
+                <div class="chart-container h-96 md:h-[500px]">
+                    <canvas id="alternativesChart"></canvas>
+                </div>
+            </section>
+
+            <section class="bg-[#0A2463] text-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center mb-6">A Call to Action: How to Fight Back</h2>
+                <p class="text-center max-w-3xl mx-auto mb-8">If you've been sold a defective product, don't give up. Use your voice and your rights to hold companies accountable.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                    <div class="bg-white text-gray-800 p-4 rounded-lg shadow">
+                        <h3 class="font-black text-2xl text-[#E14D42]">Step 1: Document</h3>
+                        <p>Keep receipts, take videos of the defect, and save all communication with customer service.</p>
+                    </div>
+                    <div class="bg-white text-gray-800 p-4 rounded-lg shadow">
+                        <h3 class="font-black text-2xl text-[#E14D42]">Step 2: Escalate</h3>
+                        <p>If your claim is denied, ask for a supervisor and state the product breaches the "implied warranty of merchantability."</p>
+                    </div>
+                    <div class="bg-white text-gray-800 p-4 rounded-lg shadow">
+                        <h3 class="font-black text-2xl text-[#E14D42]">Step 3: Report</h3>
+                        <p>File official complaints with the FTC, Better Business Bureau (BBB), and your State Attorney General.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-12 text-gray-600 text-sm">
+            <p>This infographic is based on publicly available consumer complaints and an analysis of consumer protection laws. Data is for illustrative purposes.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        function wrapLabels(label) {
+            const maxLength = 16;
+            if (typeof label !== 'string' || label.length <= maxLength) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + word).length > maxLength) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            }
+            lines.push(currentLine.trim());
+            return lines;
+        }
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        const sharedChartOptions = {
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    labels: {
+                        color: '#0A2463'
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    ticks: { color: '#0A2463' },
+                    grid: { color: '#E5E7EB' }
+                },
+                x: {
+                    ticks: { color: '#0A2463' },
+                    grid: { color: 'transparent' }
+                }
+            }
+        };
+
+        const onsetData = {
+            labels: ['After 1 Day', 'Within a Week', 'Within a Month', 'After 2 Months'].map(wrapLabels),
+            datasets: [{
+                label: 'Reported Onset of Squeak',
+                data: [35, 28, 22, 15],
+                backgroundColor: ['#E14D42', '#3E92CC', '#0A2463', '#93ABD3'],
+                borderColor: '#ffffff',
+                borderWidth: 2
+            }]
+        };
+        new Chart(document.getElementById('onsetChart'), {
+            type: 'bar',
+            data: onsetData,
+            options: { ...sharedChartOptions, indexAxis: 'y' }
+        });
+
+        const alternativesData = {
+            labels: ['Nike Reax 8 TR', 'Hoka Bondi 8', 'Brooks Ghost', 'Clove Classic', 'Skechers Work'].map(wrapLabels),
+            datasets: [{
+                label: 'Approx. Price ($)',
+                data: [90, 165, 140, 145, 80],
+                backgroundColor: '#3E92CC',
+            }, {
+                label: 'Quiet Performance Score (out of 10)',
+                data: [1, 9, 9, 10, 8],
+                backgroundColor: '#E14D42',
+            }]
+        };
+        new Chart(document.getElementById('alternativesChart'), {
+            type: 'bar',
+            data: alternativesData,
+            options: { ...sharedChartOptions, indexAxis: 'y' }
+        });
+    </script>
+
+</body>
+</html>
